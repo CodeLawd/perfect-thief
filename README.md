@@ -1,5 +1,7 @@
 # Perfect Thief
 
+> **This repo has moved.** The game now lives in [blood-arcade](https://github.com/CodeLawd/blood-arcade/tree/main/games/perfect-thief).
+
 **[Play it here](https://blood-arcade.vercel.app/perfect-thief/index.html)**. It is one of the games in the [Blood Arcade](https://github.com/CodeLawd/blood-arcade).
 
 A small browser game. You are a raccoon, and you want the diamond. Sneak past the guards, take it
